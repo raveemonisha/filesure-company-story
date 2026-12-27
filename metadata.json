@@ -1,0 +1,6 @@
+{
+  "name": "FileSure — Company Story",
+  "description": "Turn raw Indian MCA corporate filings into a clear year-by-year story, revenue and profit analysis, and transparent data audit.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
